@@ -5,17 +5,13 @@ CNN-based image classification with training experiments, a saved model and appl
 ## Implemented capabilities
 
 - Developed CNN training and image prediction workflows.
-- Included a saved model, application entry points and cloud deployment configuration.
+- Integrated model artifacts, prediction entry points and cloud deployment configuration.
 
-## Architecture / workflow
+## Workflow
 
 ```text
 Image → preprocessing → CNN → predicted class → application response
 ```
-
-## Advantages and trade-offs
-
-Use compatible dependencies and trusted model artifacts.
 
 ## Repository structure
 
