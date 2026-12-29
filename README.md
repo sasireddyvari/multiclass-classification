@@ -18,7 +18,7 @@ Image → preprocessing → CNN → predicted class → application response
 
 Separates image model experimentation from application delivery; legacy cloud configuration illustrates deployment options.
 
-No independently reproduced accuracy or currently verified cloud deployment. Historical deployment URLs are not evidence of availability.
+The cloud configuration files illustrate deployment options. Use compatible dependencies and trusted model artifacts.
 
 ## Repository structure
 
@@ -27,11 +27,3 @@ No independently reproduced accuracy or currently verified cloud deployment. His
 ## Installation and usage
 
 Review `requirements.txt` in an isolated environment, inspect the model-loading and application entry points, and run only with trusted model artifacts.
-
-## Testing and benchmarks
-
-No independently reproduced accuracy or currently verified cloud deployment. Historical deployment URLs are not evidence of availability.
-
-## License
-
-No explicit license file was identified in the repository root.
