@@ -2,11 +2,10 @@
 
 CNN-based image classification with training experiments, a saved model and application entry points.
 
-**Status:** Application prototype.
+## Implemented capabilities
 
-## Problem and approach
-
-Separates image model experimentation from application delivery; legacy cloud configuration illustrates deployment options.
+- Developed CNN training and image prediction workflows.
+- Included a saved model, application entry points and cloud deployment configuration.
 
 ## Architecture / workflow
 
@@ -16,9 +15,7 @@ Image → preprocessing → CNN → predicted class → application response
 
 ## Advantages and trade-offs
 
-Separates image model experimentation from application delivery; legacy cloud configuration illustrates deployment options.
-
-The cloud configuration files illustrate deployment options. Use compatible dependencies and trusted model artifacts.
+Use compatible dependencies and trusted model artifacts.
 
 ## Repository structure
 
