@@ -1,10 +1,37 @@
-# MulticlassClassifier
-Convolutional Neural Networks (ConvNets or CNNs) are a category of Neural Networks that have proven very effective in areas such as image recognition and classification. ConvNets have been successful in identifying faces, objects and traffic signs apart from powering vision in robots and self driving cars.  
+# Multiclass Image Classification
 
-Heroku: https://multiobjectclassifier.herokuapp.com/  
+CNN-based image classification with training experiments, a saved model and application entry points.
 
-AWS: http://multiobjectclassification-env.eba-xr7hqfmd.us-east-2.elasticbeanstalk.com/  
+**Status:** Application prototype.
 
-GCP: https://multiobjectclassifier-292209.uc.r.appspot.com  
+## Problem and approach
 
-Azure: https://multiobjectclassifier.azurewebsites.net
+Separates image model experimentation from application delivery; legacy cloud configuration illustrates deployment options.
+
+## Architecture / workflow
+
+```text
+Image → preprocessing → CNN → predicted class → application response
+```
+
+## Advantages and trade-offs
+
+Separates image model experimentation from application delivery; legacy cloud configuration illustrates deployment options.
+
+No independently reproduced accuracy or currently verified cloud deployment. Historical deployment URLs are not evidence of availability.
+
+## Repository structure
+
+`CNN.py`, `CNN_Practice.ipynb`, `multiClassClassifierCNN_Model.h5`, `predict.py`, `app.py`, `application.py`, `templates/`, cloud configuration files.
+
+## Installation and usage
+
+Review `requirements.txt` in an isolated environment, inspect the model-loading and application entry points, and run only with trusted model artifacts.
+
+## Testing and benchmarks
+
+No independently reproduced accuracy or currently verified cloud deployment. Historical deployment URLs are not evidence of availability.
+
+## License
+
+No explicit license file was identified in the repository root.
